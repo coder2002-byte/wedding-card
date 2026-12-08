@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>শুভ বিবাহ — সুপর্ণা ❤ মদন</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-bengali@5.0.11/index.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/@fontsource/tiro-bangla@5.0.19/index.css" rel="stylesheet">
+<style>
+  :root{
+    --maroon:#7a1327;
+    --maroon-deep:#5a0e1d;
+    --gold:#c99a3f;
+    --gold-light:#e7c876;
+    --cream:#fdf6e3;
+    --cream-2:#f7ebcf;
+    --ink:#4a1d22;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Tiro Bangla','Noto Serif Bengali',serif;
+    background:
+      radial-gradient(1200px 600px at 50% -10%, #fbeccb 0%, transparent 60%),
+      linear-gradient(160deg,#fdf6e3 0%,#f6e6c4 100%);
+    color:var(--ink);
+    line-height:1.75;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:0 16px}
+
+  /* ornament line */
+  .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:22px auto;color:var(--gold)}
+  .divider::before,.divider::after{content:"";height:1px;flex:1;max-width:90px;background:linear-gradient(90deg,transparent,var(--gold))}
+  .divider::after{background:linear-gradient(90deg,var(--gold),transparent)}
+  .divider span{font-size:20px}
+
+  /* HERO */
+  .hero{
+    position:relative;min-height:100vh;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;text-align:center;padding:48px 20px;
+    background:
+      radial-gradient(900px 500px at 50% 25%, rgba(201,154,63,.18), transparent 70%),
+      linear-gradient(180deg,var(--maroon-deep),var(--maroon));
+    color:var(--cream);
+    border-bottom:6px solid var(--gold);
+    overflow:hidden;
+  }
+  .hero .frame{
+    position:absolute;inset:14px;border:2px solid rgba(231,200,118,.55);border-radius:14px;pointer-events:none;
+  }
+  .hero .frame::before{content:"";position:absolute;inset:7px;border:1px solid rgba(231,200,118,.3);border-radius:10px}
+  .ganesh{font-size:40px;color:var(--gold-light);letter-spacing:2px}
+  .blessing{font-size:15px;letter-spacing:3px;color:var(--gold-light);margin-top:6px;opacity:.95}
+  .names{margin:26px 0 8px}
+  .names .n{font-size:clamp(40px,13vw,74px);line-height:1.05;font-weight:700;
+    background:linear-gradient(180deg,#fff3d6,#e7c876);-webkit-background-clip:text;background-clip:text;color:transparent;
+    text-shadow:0 2px 18px rgba(0,0,0,.25);
+    font-family:'Noto Serif Bengali',serif;}
+  .amp{font-size:clamp(24px,7vw,34px);color:var(--gold-light);margin:4px 0;display:block}
+  .tag{margin-top:14px;font-size:17px;color:#f4e3bd;letter-spacing:1px}
+  .date-badge{
+    margin-top:26px;display:inline-block;padding:12px 26px;border:1.5px solid var(--gold);
+    border-radius:999px;background:rgba(0,0,0,.18);color:var(--gold-light);font-size:18px;letter-spacing:1px
+  }
+  .scroll-hint{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:var(--gold-light);
+    font-size:13px;animation:bob 1.8s ease-in-out infinite}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+
+  /* petals */
+  .petal{position:absolute;top:-30px;font-size:16px;color:#f0c66a;opacity:.0;animation:fall linear infinite}
+  @keyframes fall{
+    0%{transform:translateY(-30px) rotate(0);opacity:0}
+    10%{opacity:.9}
+    100%{transform:translateY(105vh) rotate(360deg);opacity:0}
+  }
+
+  /* SECTIONS */
+  section.block{padding:40px 0}
+  .head{text-align:center;font-size:26px;color:var(--maroon);font-weight:700;margin-bottom:6px;font-family:'Noto Serif Bengali',serif}
+  .sub{text-align:center;color:var(--gold);font-size:14px;letter-spacing:2px;margin-bottom:22px}
+
+  .invite{
+    background:var(--cream);border:1px solid rgba(201,154,63,.4);border-radius:16px;
+    padding:26px 22px;box-shadow:0 10px 30px rgba(122,19,39,.08);text-align:center;font-size:16.5px
+  }
+  .invite .om{color:var(--maroon);font-size:19px;font-weight:700;margin-bottom:14px}
+  .invite p{margin:10px 0}
+  .hl{color:var(--maroon);font-weight:700}
+
+  /* couple cards */
+  .couple{display:grid;grid-template-columns:1fr;gap:18px}
+  @media(min-width:560px){.couple{grid-template-columns:1fr 1fr}}
+  .card{
+    background:linear-gradient(180deg,#fff,var(--cream-2));
+    border:1px solid rgba(201,154,63,.5);border-radius:16px;padding:24px 20px;text-align:center;
+    box-shadow:0 8px 24px rgba(122,19,39,.07);position:relative
+  }
+  .card .role{font-size:13px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}
+  .card .who{font-size:30px;color:var(--maroon);font-weight:700;margin:8px 0 4px;font-family:'Noto Serif Bengali',serif}
+  .card .parents{font-size:14.5px;color:var(--ink);opacity:.9}
+  .card .addr{font-size:13.5px;color:#6b4a3a;margin-top:10px;opacity:.85}
+  .heart-sep{text-align:center;font-size:26px;color:var(--maroon);margin:4px 0}
+
+  /* events */
+  .events{display:grid;gap:16px}
+  .event{
+    display:flex;gap:16px;align-items:flex-start;background:var(--cream);
+    border:1px solid rgba(201,154,63,.4);border-left:5px solid var(--maroon);
+    border-radius:14px;padding:18px 18px;box-shadow:0 6px 18px rgba(122,19,39,.06)
+  }
+  .event .ico{font-size:26px;line-height:1}
+  .event h3{color:var(--maroon);font-size:19px;margin-bottom:2px;font-family:'Noto Serif Bengali',serif}
+  .event .when{font-size:15px}
+  .event .where{font-size:14px;color:#6b4a3a;margin-top:4px}
+
+  /* countdown */
+  .count-wrap{text-align:center;background:linear-gradient(160deg,var(--maroon),var(--maroon-deep));
+    color:var(--cream);border-radius:18px;padding:30px 18px;border:1px solid var(--gold)}
+  .count-wrap .lab{color:var(--gold-light);letter-spacing:2px;font-size:14px;margin-bottom:18px}
+  .cd{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+  .cd .u{min-width:68px;background:rgba(0,0,0,.2);border:1px solid rgba(231,200,118,.35);
+    border-radius:12px;padding:12px 6px}
+  .cd .num{font-size:30px;font-weight:700;color:#fff;font-family:'Noto Serif Bengali',serif}
+  .cd .t{font-size:12px;color:var(--gold-light);letter-spacing:1px}
+  .married{font-size:22px;color:var(--gold-light)}
+
+  /* venue button */
+  .venue-box{text-align:center}
+  .map-btn{display:inline-block;margin-top:10px;padding:12px 26px;background:var(--maroon);color:var(--cream);
+    border-radius:999px;text-decoration:none;font-size:15px;letter-spacing:.5px;border:1px solid var(--gold);
+    transition:transform .15s}
+  .map-btn:active{transform:scale(.97)}
+
+  /* footer */
+  footer{background:linear-gradient(180deg,var(--maroon),var(--maroon-deep));color:var(--cream);
+    text-align:center;padding:40px 20px;border-top:6px solid var(--gold);margin-top:30px}
+  footer .pray{color:var(--gold-light);font-size:15px;margin-bottom:10px}
+  footer .from{font-size:15px;opacity:.9}
+  footer .host{font-size:22px;color:var(--gold-light);margin-top:4px;font-family:'Noto Serif Bengali',serif}
+  .share{margin-top:22px;padding:12px 28px;background:#25D366;color:#fff;border:none;border-radius:999px;
+    font-size:15px;font-family:inherit;cursor:pointer}
+
+  /* reveal anim */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.show{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="frame"></div>
+    <div id="petals"></div>
+    <div class="ganesh">ॐ</div>
+    <div class="blessing">শ্রী শ্রী প্রজাপতয়ে নমঃ</div>
+    <div class="names">
+      <span class="n">সুপর্ণা</span>
+      <span class="amp">❤</span>
+      <span class="n">মদন</span>
+    </div>
+    <div class="tag">শুভ বিবাহ অনুষ্ঠানে আপনি সাদর আমন্ত্রিত</div>
+    <div class="date-badge">১৩ ডিসেম্বর ২০২৬ &nbsp;•&nbsp; রবিবার</div>
+    <div class="scroll-hint">নিচে স্ক্রোল করুন ⌄</div>
+  </div>
+
+  <div class="wrap">
+
+    <!-- INVITE TEXT -->
+    <section class="block reveal">
+      <div class="divider"><span>❦</span></div>
+      <div class="invite">
+        <div class="om">॥ শুভ বিবাহ ॥</div>
+        <p>সবিনয় নিবেদন,</p>
+        <p>প্রকৃতির শাশ্বত বিধির বিধানে প্রজাপতি ক্ষত্রি মাঙ্গলিক নিয়মে, মঙ্গলশঙ্খ আর সানাইয়ের সুরধ্বনিতে বেদমন্ত্র উচ্চারণে আগামী <span class="hl">২৬শে অগ্রহায়ণ ১৪৩৩ (ইং ১৩/১২/২০২৬), রবিবার</span> আমার কন্যা <span class="hl">কল্যাণীয়া সুপর্ণা</span>-র সহিত ধানতলা, নদীয়া নিবাসী শ্রী নিরাপদ মন্ডল মহাশয়ের পুত্র <span class="hl">কল্যাণীয় মদন</span>-এর শুভপরিণয় সুসম্পন্ন হইবে।</p>
+        <p>এই শুভ অনুষ্ঠানে উপস্থিত থাকিয়া প্রীতিভোজে যোগদান করিয়া নবদম্পতিকে আশীর্বাদ দানে বাধিত করিবেন। প্রমাদবশত নিমন্ত্রণের ত্রুটি মার্জনীয়।</p>
+      </div>
+    </section>
+
+    <!-- COUPLE -->
+    <section class="block reveal">
+      <div class="head">পরিচিতি</div>
+      <div class="sub">BRIDE &amp; GROOM</div>
+      <div class="couple">
+        <div class="card">
+          <div class="role">পাত্রী</div>
+          <div class="who">সুপর্ণা গয়ালী</div>
+          <div class="parents">কন্যা<br>শ্রী বিশ্বনাথ গয়ালী<br>ও শ্রীমতী রীতা গয়ালী</div>
+          <div class="addr">শিমুলতলা, কৃষ্ণনগর<br>কোতোয়ালী, নদীয়া — পিন ৭৪১১০১</div>
+        </div>
+        <div class="card">
+          <div class="role">পাত্র</div>
+          <div class="who">মদন মন্ডল</div>
+          <div class="parents">পুত্র<br>শ্রী নিরাপদ মন্ডল<br>ও শ্রীমতী বিভারাণী মন্ডল</div>
+          <div class="addr">রঘুনাথপুর, চর রঘুনাথপুর<br>ধানতলা, নদীয়া — পিন ৭৪১৫০১</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COUNTDOWN -->
+    <section class="block reveal">
+      <div class="count-wrap">
+        <div class="lab">শুভ দিনের অপেক্ষায়</div>
+        <div class="cd" id="countdown">
+          <div class="u"><div class="num" id="d">0</div><div class="t">দিন</div></div>
+          <div class="u"><div class="num" id="h">0</div><div class="t">ঘণ্টা</div></div>
+          <div class="u"><div class="num" id="m">0</div><div class="t">মিনিট</div></div>
+          <div class="u"><div class="num" id="s">0</div><div class="t">সেকেন্ড</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EVENTS -->
+    <section class="block reveal">
+      <div class="head">অনুষ্ঠানসূচি</div>
+      <div class="sub">EVENTS</div>
+      <div class="events">
+        <div class="event">
+          <div class="ico">🌿</div>
+          <div>
+            <h3>গাত্র হরিদ্রা ও শুভ বিবাহ</h3>
+            <div class="when">২৬শে অগ্রহায়ণ ১৪৩৩ &nbsp;•&nbsp; ১৩ ডিসেম্বর ২০২৬, রবিবার</div>
+          </div>
+        </div>
+        <div class="event">
+          <div class="ico">🍽️</div>
+          <div>
+            <h3>প্রীতিভোজ</h3>
+            <div class="when">১৩ ডিসেম্বর ২০২৬, রবিবার সন্ধ্যায়</div>
+            <div class="where">স্থান: নিজ বাসভবন, শিমুলতলা, কৃষ্ণনগর, নদীয়া</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VENUE -->
+    <section class="block reveal">
+      <div class="head">স্থান</div>
+      <div class="sub">VENUE</div>
+      <div class="invite venue-box">
+        <p class="hl" style="font-size:18px">নিজ বাসভবন</p>
+        <p>শিমুলতলা, কৃষ্ণনগর, নদীয়া</p>
+        <a class="map-btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=Simultala+Krishnanagar+Nadia">📍 গুগল ম্যাপে দেখুন</a>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="divider" style="--gold:#e7c876"><span>❦</span></div>
+    <div class="pray">নবদম্পতির মঙ্গল কামনায়</div>
+    <div class="from">বিনীত —</div>
+    <div class="host">শ্রী বিশ্বনাথ গয়ালী</div>
+    <button class="share" onclick="shareCard()">🔗 আমন্ত্রণ শেয়ার করুন</button>
+  </footer>
+
+<script>
+  // falling petals
+  (function(){
+    const box=document.getElementById('petals');
+    const emo=['🌸','❀','✿','🌼'];
+    for(let i=0;i<14;i++){
+      const p=document.createElement('div');
+      p.className='petal';
+      p.textContent=emo[i%emo.length];
+      p.style.left=Math.random()*100+'%';
+      p.style.animationDuration=(6+Math.random()*7)+'s';
+      p.style.animationDelay=(Math.random()*8)+'s';
+      p.style.fontSize=(12+Math.random()*14)+'px';
+      box.appendChild(p);
+    }
+  })();
+
+  // countdown to reception 17 Dec 2026, 19:00 IST (UTC+5:30 -> 13:30 UTC)
+  const target=new Date(Date.UTC(2026,11,13,13,30,0));
+  function toBn(n){return String(n).replace(/[0-9]/g,d=>'০১২৩৪৫৬৭৮৯'[d]);}
+  function tick(){
+    const now=new Date();
+    let diff=Math.floor((target-now)/1000);
+    const cd=document.getElementById('countdown');
+    if(diff<=0){cd.innerHTML='<div class="married">❤ শুভ পরিণয় সম্পন্ন ❤</div>';return;}
+    const d=Math.floor(diff/86400);diff%=86400;
+    const h=Math.floor(diff/3600);diff%=3600;
+    const m=Math.floor(diff/60);const s=diff%60;
+    document.getElementById('d').textContent=toBn(d);
+    document.getElementById('h').textContent=toBn(h);
+    document.getElementById('m').textContent=toBn(m);
+    document.getElementById('s').textContent=toBn(s);
+  }
+  tick();setInterval(tick,1000);
+
+  // reveal on scroll
+  const io=new IntersectionObserver((es)=>{
+    es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show');});
+  },{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // share
+  function shareCard(){
+    const data={title:'শুভ বিবাহ — সুপর্ণা ও মদন',text:'আমাদের শুভ বিবাহ অনুষ্ঠানে আপনি সাদর আমন্ত্রিত 🙏',url:location.href};
+    if(navigator.share){navigator.share(data).catch(()=>{});}
+    else{navigator.clipboard?.writeText(location.href);alert('লিঙ্ক কপি হয়েছে!');}
+  }
+</script>
+</body>
+</html>
